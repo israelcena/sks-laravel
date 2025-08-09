@@ -1,6 +1,7 @@
 ---
 deployment:
   tasks:
+    - git push origin main
     - export COMPOSER_ALLOW_SUPERUSER=1
     - /opt/cpanel/composer/bin/composer install --no-dev --prefer-dist --optimize-autoloader
     - cp .env.example .env || true
