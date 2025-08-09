@@ -1,0 +1,101 @@
+[15-Jul-2025 20:44:06 America/Fortaleza] PHP Warning:  Constant PASSWORD_DEFAULT already defined in /home1/sksvia98/assinatura.sksviagens.com.br/update_pass.php on line 17
+[16-Jul-2025 00:57:14 UTC] PHP Warning:  Undefined array key "widgetType" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php on line 2068
+[16-Jul-2025 00:57:14 UTC] PHP Warning:  Undefined array key "widgetType" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/managers/elements.php on line 73
+[16-Jul-2025 00:57:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_default_args() on array in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/managers/elements.php:83
+Stack trace:
+#0 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php(2070): Elementor\Elements_Manager->create_element_instance(Array)
+#1 [internal function]: Elementor\Core\Base\Document->Elementor\Core\Base\{closure}(Array, Array)
+#2 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(265): call_user_func(Object(Closure), Array, Array)
+#3 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(269): Elementor\DB->iterate_data(Array, Object(Closure), Array)
+#4 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(262): Elementor\DB->iterate_data(Array, Object(Closure), Array)
+#5 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(269): Elementor\DB->iterate_data(Array, Object(Closure), Array)
+#6 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php(2067): Elementor\DB->iterate_data(Array, Object(Closure))
+#7 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php(1910): Elementor\Core\Base\Document->iterate_elements(Array, Array, 'render')
+#8 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/frontend.php(691): Elementor\Core\Base\Document->update_runtime_elements()
+#9 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/frontend.php(669): Elementor\Frontend->handle_page_assets(25)
+#10 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/header-footer-elementor/inc/class-header-footer-elementor.php(493): Elementor\Frontend->enqueue_styles()
+#11 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(324): Header_Footer_Elementor->enqueue_scripts('')
+#12 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#13 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#14 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/script-loader.php(2299): do_action('wp_enqueue_scri...')
+#15 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(324): wp_enqueue_scripts('')
+#16 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#17 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#18 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/general-template.php(3192): do_action('wp_head')
+#19 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/modules/page-templates/templates/canvas.php(19): wp_head()
+#20 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/template-loader.php(106): include('/home1/sksvia98...')
+#21 /home1/sksvia98/assinatura.sksviagens.com.br/wp-blog-header.php(19): require_once('/home1/sksvia98...')
+#22 /home1/sksvia98/assinatura.sksviagens.com.br/index.php(17): require('/home1/sksvia98...')
+#23 {main}
+  thrown in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/managers/elements.php on line 83
+[16-Jul-2025 00:57:18 UTC] PHP Warning:  Undefined array key "widgetType" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php on line 2068
+[16-Jul-2025 00:57:18 UTC] PHP Warning:  Undefined array key "widgetType" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/managers/elements.php on line 73
+[16-Jul-2025 00:57:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_default_args() on array in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/managers/elements.php:83
+Stack trace:
+#0 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php(2070): Elementor\Elements_Manager->create_element_instance(Array)
+#1 [internal function]: Elementor\Core\Base\Document->Elementor\Core\Base\{closure}(Array, Array)
+#2 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(265): call_user_func(Object(Closure), Array, Array)
+#3 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(269): Elementor\DB->iterate_data(Array, Object(Closure), Array)
+#4 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(262): Elementor\DB->iterate_data(Array, Object(Closure), Array)
+#5 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(269): Elementor\DB->iterate_data(Array, Object(Closure), Array)
+#6 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php(2067): Elementor\DB->iterate_data(Array, Object(Closure))
+#7 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php(1910): Elementor\Core\Base\Document->iterate_elements(Array, Array, 'render')
+#8 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/frontend.php(691): Elementor\Core\Base\Document->update_runtime_elements()
+#9 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/frontend.php(669): Elementor\Frontend->handle_page_assets(26)
+#10 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/header-footer-elementor/inc/class-header-footer-elementor.php(493): Elementor\Frontend->enqueue_styles()
+#11 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(324): Header_Footer_Elementor->enqueue_scripts('')
+#12 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#13 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#14 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/script-loader.php(2299): do_action('wp_enqueue_scri...')
+#15 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(324): wp_enqueue_scripts('')
+#16 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#17 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#18 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/general-template.php(3192): do_action('wp_head')
+#19 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/modules/page-templates/templates/canvas.php(19): wp_head()
+#20 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/template-loader.php(106): include('/home1/sksvia98...')
+#21 /home1/sksvia98/assinatura.sksviagens.com.br/wp-blog-header.php(19): require_once('/home1/sksvia98...')
+#22 /home1/sksvia98/assinatura.sksviagens.com.br/index.php(17): require('/home1/sksvia98...')
+#23 {main}
+  thrown in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/managers/elements.php on line 83
+[16-Jul-2025 00:57:21 UTC] PHP Warning:  Undefined array key "widgetType" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php on line 2068
+[16-Jul-2025 00:57:21 UTC] PHP Warning:  Undefined array key "widgetType" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/managers/elements.php on line 73
+[16-Jul-2025 00:57:21 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get_default_args() on array in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/managers/elements.php:83
+Stack trace:
+#0 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php(2070): Elementor\Elements_Manager->create_element_instance(Array)
+#1 [internal function]: Elementor\Core\Base\Document->Elementor\Core\Base\{closure}(Array, Array)
+#2 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(265): call_user_func(Object(Closure), Array, Array)
+#3 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(269): Elementor\DB->iterate_data(Array, Object(Closure), Array)
+#4 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(262): Elementor\DB->iterate_data(Array, Object(Closure), Array)
+#5 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/db.php(269): Elementor\DB->iterate_data(Array, Object(Closure), Array)
+#6 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php(2067): Elementor\DB->iterate_data(Array, Object(Closure))
+#7 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/core/base/document.php(1910): Elementor\Core\Base\Document->iterate_elements(Array, Array, 'render')
+#8 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/frontend.php(691): Elementor\Core\Base\Document->update_runtime_elements()
+#9 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/frontend.php(669): Elementor\Frontend->handle_page_assets(29)
+#10 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/header-footer-elementor/inc/class-header-footer-elementor.php(493): Elementor\Frontend->enqueue_styles()
+#11 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(324): Header_Footer_Elementor->enqueue_scripts('')
+#12 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#13 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#14 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/script-loader.php(2299): do_action('wp_enqueue_scri...')
+#15 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(324): wp_enqueue_scripts('')
+#16 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters(NULL, Array)
+#17 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#18 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/general-template.php(3192): do_action('wp_head')
+#19 /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/modules/page-templates/templates/canvas.php(19): wp_head()
+#20 /home1/sksvia98/assinatura.sksviagens.com.br/wp-includes/template-loader.php(106): include('/home1/sksvia98...')
+#21 /home1/sksvia98/assinatura.sksviagens.com.br/wp-blog-header.php(19): require_once('/home1/sksvia98...')
+#22 /home1/sksvia98/assinatura.sksviagens.com.br/index.php(17): require('/home1/sksvia98...')
+#23 {main}
+  thrown in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/managers/elements.php on line 83
+[16-Jul-2025 00:57:24 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[16-Jul-2025 00:59:16 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[16-Jul-2025 00:59:16 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[16-Jul-2025 00:59:16 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[16-Jul-2025 01:00:27 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[16-Jul-2025 01:00:27 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[16-Jul-2025 01:00:27 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[16-Jul-2025 01:00:27 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[16-Jul-2025 01:00:27 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[16-Jul-2025 01:00:27 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[16-Jul-2025 01:00:27 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[16-Jul-2025 01:00:27 UTC] PHP Warning:  Undefined array key "_column_size" in /home1/sksvia98/assinatura.sksviagens.com.br/wp-content/plugins/elementor/includes/elements/column.php on line 1047
+[21-Jul-2025 16:46:09 UTC] Erro de desativação de evento de cron para o gancho: epc_scheduled_purge_all, código de erro: could_not_set, mensagem de erro: Não foi possível salvar a lista de evento do cron, dados: {"schedule":false,"args":[]}
